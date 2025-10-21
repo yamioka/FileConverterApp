@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FileConverterApp", "FileConverterApp\FileConverterApp.csproj", "{A7FBBA59-4EBE-457A-91EF-09C7E7163B1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7FBBA59-4EBE-457A-91EF-09C7E7163B1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7FBBA59-4EBE-457A-91EF-09C7E7163B1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7FBBA59-4EBE-457A-91EF-09C7E7163B1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7FBBA59-4EBE-457A-91EF-09C7E7163B1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {617A754D-B42B-4634-8DF8-D5686A61EC46}
+	EndGlobalSection
+EndGlobal

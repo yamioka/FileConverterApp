@@ -1,0 +1,43 @@
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe.config
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.pdb
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.AssemblyReference.cache
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Form1.resources
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Properties.Resources.resources
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.GenerateResource.cache
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.CoreCompileInputs.cache
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.pdb
+C:\Users\Freak\source\repos\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe.config
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe.config
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.pdb
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.AssemblyReference.cache
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe.config
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Form1.resources
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Properties.Resources.resources
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.GenerateResource.cache
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.CoreCompileInputs.cache
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe
+C:\Users\Freak\Desktop\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.pdb
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe.config
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.pdb
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.AssemblyReference.cache
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Form1.resources
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Properties.Resources.resources
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.GenerateResource.cache
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.CoreCompileInputs.cache
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.pdb
+C:\Users\Freak\Desktop\Yonis's Systems\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe.config
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.AssemblyReference.cache
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.exe
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.pdb
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe.config
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.exe
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\bin\Debug\FileConverterApp.pdb
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Form1.resources
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.Properties.Resources.resources
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.GenerateResource.cache
+C:\Все остальное\Учеба\FileConverterApp\FileConverterApp\obj\Debug\FileConverterApp.csproj.CoreCompileInputs.cache
